@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-tool-catalog"
+version = "0.1.0"
+description = "Generate human-readable Markdown or HTML docs for any MCP server's tools."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Shriram K. Vasudevan" }]
+keywords = ["mcp", "model-context-protocol", "documentation", "catalog", "aaif"]
+
+[project.scripts]
+mcp-tool-catalog = "mcp_tool_catalog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
